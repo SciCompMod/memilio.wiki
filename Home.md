@@ -2,4 +2,4 @@ Welcome to the memilio wiki. Here, you will find useful information on general c
 
 Git workflow and change process
 
-Coding Guidelines
+[Coding guidelines](coding-guidelines)
