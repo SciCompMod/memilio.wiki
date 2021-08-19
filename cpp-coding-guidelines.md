@@ -138,7 +138,11 @@ AlwaysBreakTemplateDeclarations: Yes
 AllowShortLambdasOnASingleLine: Empty
 ```
 
-These settings are set in the file `.clang-format` in the root directory of the repository. The Beautifier plugin shipped with QtCreator supports clang-format (help could also be provided by [https://www.vikingsoftware.com/using-clang-format-with-qtcreator/](https://www.vikingsoftware.com/using-clang-format-with-qtcreator/)), so you will be able to automatically format your code. For Visual Studio Code or VSCodium, install the Clang-format extension and add the lines:
+These settings are set in the file `.clang-format` in the root directory of the repository. 
+
+**Using clang-format with either Qt, Visual Studio Code, or VSCodium**
+
+The Beautifier plugin shipped with QtCreator supports clang-format (help could also be provided by [https://www.vikingsoftware.com/using-clang-format-with-qtcreator/](https://www.vikingsoftware.com/using-clang-format-with-qtcreator/)), so you will be able to automatically format your code. For Visual Studio Code or VSCodium, install the Clang-format extension and add the lines:
 
     "editor.formatOnSave": true,
     "clang-format.executable": "...path...to...clang-format-executable",
