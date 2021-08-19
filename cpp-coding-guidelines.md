@@ -138,9 +138,23 @@ AlwaysBreakTemplateDeclarations: Yes
 AllowShortLambdasOnASingleLine: Empty
 ```
 
-These settings are set in the file `.clang-format` in the root directory of the repository. The Beautifier plugin shipped with QtCreator supports clang-format (help could also be provided by [https://www.vikingsoftware.com/using-clang-format-with-qtcreator/](https://www.vikingsoftware.com/using-clang-format-with-qtcreator/)), so you will be able to automatically format your code. For Visual Studio Code or VSCodium, install the Clang-format extension, add the lines:
+These settings are set in the file `.clang-format` in the root directory of the repository. The Beautifier plugin shipped with QtCreator supports clang-format (help could also be provided by [https://www.vikingsoftware.com/using-clang-format-with-qtcreator/](https://www.vikingsoftware.com/using-clang-format-with-qtcreator/)), so you will be able to automatically format your code. For Visual Studio Code or VSCodium, install the Clang-format extension and add the lines:
 
     "editor.formatOnSave": true,
-    "clang-format.executable": "...path...to...clang-format.exe",
+    "clang-format.executable": "...path...to...clang-format-executable",
 
-to your settings.json and store the above code formatting rules in a file named ".clang-format" in the working directory of VSCode or VSCodium.
+to your settings.json and store the above code formatting rules in a file named ".clang-format" in the working directory of VSCode or VSCodium. For VSCodium, the clang-format extension is not in the marketplace and has to be installed manually via
+
+`codium --install-extension EXTENSION.vsix`
+
+
+Note: The clang-format provided by default in Debian/Ubuntu is quiet old and with our style file the issue
+
+```YAML:21:34: error: invalid boolean
+AlwaysBreakTemplateDeclarations: Yes
+                                 ^~~
+Error reading PATH/.clang-format: Invalid argument
+```
+
+
+might appear. In that case, update clang-format or install a newer version (e.g. clang-format-10) manually and point to its executable.
