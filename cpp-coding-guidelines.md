@@ -5,7 +5,7 @@ C++ Standard:
  - C++ 14, higher standards are currently not allowed
 
 Namespaces:
-  - Use the ```epi``` namespace. 
+  - Use the ```mio``` namespace. 
 
 Naming rules:
   - Classes begin with large Letters , e.g. ``class MyClass ``
