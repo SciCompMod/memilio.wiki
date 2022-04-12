@@ -16,11 +16,9 @@
 The software development process is inspired by [Scrum](https://en.wikipedia.org/wiki/Scrum_(software_development)) and the development of the core developers is organized in sprints. The rules below only partially apply to external (non-core) contributors.
 
 ### General
-- A sprint is a temporal limited cycle of a fixed time, in our case **two** weeks. 
+- A sprint is a temporal limited cycle of a fixed time, in our case **three** weeks. 
 - The scope of work will be defined in a sprint meeting where work is related to issues.
-- One sprint is defined as a [project](https://github.com/DLR-SC/memilio/projects) in the repository.
-- The issues related to one sprint are attributed to the project for this sprint.
-- Furtheremore, for every sprint a new board is opended which just shows the issue for the sprint-project.
+- Sprints are organized via the Zenhub app: [https://app.zenhub.com/workspaces/pandemos-614316fd7ccb67000fcf886b/board](https://app.zenhub.com/workspaces/pandemos-614316fd7ccb67000fcf886b/board)
 
 #### Procedure
 - At the latest in the morning *before* every sprint meeting, all developers are encouraged to think about which issues should be processed in the upcoming sprint independent of if those issues are tasks for oneself or someone else. Therefore, those issues are marked with the upcoming project.
