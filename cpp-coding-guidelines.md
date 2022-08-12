@@ -111,7 +111,7 @@ case TIGL_X_Z_PLANE:
 
 ### const
 
-Please use east coast const
+Please use east const
 
 ```
 int const c = 1;
