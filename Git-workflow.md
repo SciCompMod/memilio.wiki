@@ -18,7 +18,8 @@ The software development process is inspired by [Scrum](https://en.wikipedia.org
 ### General
 - A sprint is a temporal limited cycle of a fixed time, in our case **three** weeks. 
 - The scope of work will be defined in a sprint meeting where work is related to issues.
-- Sprints are organized via the Zenhub app: [https://app.zenhub.com/workspaces/pandemos-614316fd7ccb67000fcf886b/board](https://app.zenhub.com/workspaces/pandemos-614316fd7ccb67000fcf886b/board)
+- MEmilio-related issues are categorized in three different classes: agent-based modeling, equation-based modeling and MEmilio: data, tools and more. If a clear categorization is not possible, issues may be assigned to more than one classes.
+- Sprints are organized via the new GitHub Project boards: https://github.com/DLR-SC/memilio/projects
 
 #### Procedure
 - At the latest in the morning *before* every sprint meeting, all developers are encouraged to think about which issues should be processed in the upcoming sprint independent of if those issues are tasks for oneself or someone else. Therefore, those issues are marked with the upcoming project.
