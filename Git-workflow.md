@@ -22,15 +22,16 @@ The software development process is inspired by [Scrum](https://en.wikipedia.org
 - Sprints are organized via the new GitHub Project boards: https://github.com/DLR-SC/memilio/projects
 
 #### Procedure
-- At the latest in the morning *before* every sprint meeting, all developers are encouraged to think about which issues should be processed in the upcoming sprint independent of if those issues are tasks for oneself or someone else. Therefore, those issues are marked with the upcoming project.
+- At the latest in the morning *before* every sprint meeting, all developers are encouraged to think about which issues should be processed in the upcoming sprint independent of if those issues are tasks for oneself or someone else. Therefore, those issues are marked with the upcoming project. Every developer should put the issues they want to work on or request others to work on to the "SprintBacklog" and tag them with the next sprint number.
 - Shortly before the meeting **every** developer should already look at the project issues and think about the time needed for realization.
 - In the meeting, we go through the different issues, and clarify questions and comments.
 
 ## New tasks
 
 - For every single programming task, bug report, discussion item etc. open a new issue.
-- Every issue should contain a detailed description of the task and subtasks even understandable for all developers in the project
+- Every issue should contain a detailed description of the task and subtasks even understandable for all developers in the project.
 - A new issue has no status label. Additional labels should be appended, see the label list below. At this point in time, it is not necessary to assign it to someone.
+- Every issue should be tagged with as least one of the projects, if possible.
 - Tasks (issues) which are attributed to a sprint are tracked in an [issue board](https://github.com/DLR-SC/memilio/projects) to be found under "Projects".
 
 ## Working on an issue
