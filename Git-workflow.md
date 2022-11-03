@@ -22,7 +22,7 @@ The software development process is inspired by [Scrum](https://en.wikipedia.org
 - Sprints are organized via the new GitHub Project boards: https://github.com/DLR-SC/memilio/projects
 
 #### Procedure
-- At the latest in the morning *before* every sprint meeting, all developers are encouraged to think about which issues should be processed in the upcoming sprint independent of if those issues are tasks for oneself or someone else. Therefore, those issues are marked with the upcoming project. Every developer should put the issues they want to work on or request others to work on to the "SprintBacklog" and tag them with the next sprint number.
+- At the latest in the morning *before* every sprint meeting, all developers are encouraged to think about which issues should be processed in the upcoming sprint independent of if those issues are tasks for oneself or someone else. Therefore, those issues are marked with the upcoming project. Every developer should put the issues they want to work on or request others to work on to the "SprintBacklog" and attribute them with the next sprint number.
 - Shortly before the meeting **every** developer should already look at the project issues and think about the time needed for realization.
 - In the meeting, we go through the different issues, and clarify questions and comments.
 
@@ -39,8 +39,7 @@ The software development process is inspired by [Scrum](https://en.wikipedia.org
 - When you start working on an issue, make sure it is attributed to the current sprint.
 - Then, you assign it to you and move it into the column "In Progress" or change the label to "status::in progess". If code changes are involved, create a branch. If you are working with a partner, mention the partner in the issue description. The assignee is responsible for the ticket.
 - You should only work on one ticket at a time. It shouldn't happen that two tickets are "In Progress" at the same time.
-- If you completed the issue, set pull request to "Resolved". Check that all coding requirements of the author (automatically added as check boxes) are met. Assign the pull request to the person who should review your work and move the issue into the column "in review" or change the status to "status::in review". 
-
+- If you completed the issue, set pull request to "Ready for Review". Check that all coding requirements of the author (automatically added as check boxes) are met. Assign the pull request to the person who should review your work and move the issue into the column "in review" or change the status to "status::in review". 
 
 ## Review
 -  The task of the reviewer is to check the code for correctness, compliance of the [coding guidelines](coding-guidelines), completeness, quality etc.
