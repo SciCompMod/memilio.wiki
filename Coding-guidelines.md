@@ -11,6 +11,8 @@ pre-commit install
 
 For more information about `pre-commit` check [here](https://docs.pymc.io/en/latest/contributing/python_style.html) and this short video series: https://calmcode.io/pre-commit/the-problem.html
 
+Please be aware that the `isort` pre-commit hook accidentally sorts our own code with third party libraries, also see: https://github.com/PyCQA/isort/issues/2068 Be therefore sure to not commit python code from a worktree.
+
 # Language-specific
 
 * [C++ Coding Guidelines](cpp-coding-guidelines)
