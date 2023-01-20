@@ -115,21 +115,6 @@ case TIGL_X_Z_PLANE:
 }
 ```
 
-### const
-
-Please use east const
-
-```
-int const c = 1;
-int const& cr = i;
-// pointer to const int
-int const* pc = &i;
-// const pointer to int
-int *const cp = &i;
-// const pointer to const int
-int const*const cpc = &i;
-```
-
 
 ### Automatic code formatting with clang-format ###
 
