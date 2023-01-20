@@ -36,7 +36,13 @@ Includes:
 
 
 Code Documentation:
-  - Use doxygen docstrings
+  - Use doxygen docstrings. In particular
+    - Write an explicit @brief for method documentsions. Continue the detailed description in the next line.
+    - Always start a line with a capital letter and end with a dot.
+    - The plural of classes, objects etc. should be denoted with a % sign between class name and plural s. This is in order to visualize it correctly and provide a link on the doxygen page.
+    - Use [in], [out], or [in, out] after @param in order to clarify if parameters are used as input, output or in- and output parameters.
+    - To reference to enums put a # sign before the name.
+    - Plase also provide a description for member variables; use `///< DESCRIPTION`  or `/**< DESCRIPTION */` for two lines. Keep it short.
 
 
 # Mandatory C++ Style Guidelines
