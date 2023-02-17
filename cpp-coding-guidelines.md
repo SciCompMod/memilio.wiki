@@ -56,19 +56,19 @@ The style guidelines are adopted from [TiGL](https://github.com/DLR-SC/tigl).
  - Use 4 spaces indentation. **Don't use tabs!**
  - Exceptions:
    - public/protected/private keywords in class definitions
-   - namespace epi
+   - namespaces
 
 ```cpp
-namespace epi
+namespace mio
 {
 namespace foo
 {
-    namespace bar 
-    {
-        /*some code*/
-    }
-}
-} // namespace epi
+namespace bar 
+{
+    /*some code*/
+} // namespace bar
+} // namespace foo
+} // namespace mio
 ```
 ### Definitions and Declarations
 
@@ -138,7 +138,7 @@ BraceWrapping:
 BreakBeforeBraces: "Custom"
 PointerAlignment: Left
 AllowShortFunctionsOnASingleLine: false
-NamespaceIndentation: Inner
+NamespaceIndentation: None
 BreakConstructorInitializersBeforeComma: true
 AlwaysBreakTemplateDeclarations: Yes
 AllowShortLambdasOnASingleLine: Empty
