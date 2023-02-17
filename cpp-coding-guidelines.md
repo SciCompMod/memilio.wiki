@@ -24,7 +24,7 @@ Exceptions:
 Logging:
   - Do not use printfs
   - Use the logging functions from ```logging.h```
-  - For debug logs, use ```epi::log_debug(msg)```
+  - For debug logs, use ```mio::log_debug(msg)```
 
 Includes:
   - Please use include guards with capitalized name of the header file (test.h -> #ifndefine TEST_H)
