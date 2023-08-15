@@ -3,6 +3,7 @@
 - There is a main but no release or develop branch. The main branch is always stable and the latest release can be found as a tagged commit on the main branch. Stable means that all tests pass.
 - All actual work is done in task branches, regardless of whether it's a feature, a bugfix, or a performance analysis.
 - Task branches are generally created from the main branch.
+- Please **never rebase** your branches, **always use merging** (with the main or other changes) such that committed changes can be followed in the history. There will be a squashed commit, when the changes are added to the main branch.
 - The name of a task branch satisfies the following template: "issueId-issueName".
 - Each commit must have a meaningful commit message.
 - In general, we should try to keep the branches working. However, if you need to commit a non-working change, please begin the commit message with "[ci skip] non-working" for the following reasons
