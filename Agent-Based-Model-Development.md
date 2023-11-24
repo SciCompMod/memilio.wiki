@@ -1,6 +1,6 @@
 ## Benchmarks
 
-Run the ABM benchmark suite to check the performance of new features. Compare the runtimes before and after your changes to make sure there is no performance regression. The benchmark suite contains a number of benchmarks of different size.
+There is a suite of benchmarks for the ABM that can be used to check the performance. The suite contains setups of different sizes. If you added a new feature (i.e., you didn't just fix a bug in an existing feature), make sure the feature is actually used by the benchmark. Add it to the benchmark if necessary, then run the benchmark to see if the cost for the new feature is acceptable and as expected. Most new features will add some overhead, but this needs to be limited so runtime doesn't grow out of control. If you did not add any new feature, just run the benchmark before and after your changes to make sure there are no performance regressions. This process will hopefully be automated soon by running benchmarks in the CI.
 
 Build the benchmarks by defining the cmake variable MEMILIO_BUILD_BENCHMARKS=ON in the build. Make sure to use a Release build, to test performance.
 
