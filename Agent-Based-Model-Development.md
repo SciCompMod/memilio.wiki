@@ -25,7 +25,9 @@ abm_benchmark/abm_benchmark_100k      18216 ms        18214 ms            1
 abm_benchmark/abm_benchmark_200k      41492 ms        41489 ms            1
 ```
 
-You may get a warning `***WARNING*** CPU scaling is enabled, the benchmark real time measurements may be noisy and will incur extra overhead.` If possible, disable CPU scaling to improve the consistency of results, see [here](https://google.github.io/benchmark/reducing_variance.html). You also want to have as little other load on your system as possible while the benchmark is running. If it is not possible to disable frequency scaling you need to increase the runtime of the benchmark with the commands below, but constant CPU frequency is necessary to get the most reliable results and measure small differences.
+You may get a warning `***WARNING*** CPU scaling is enabled, the benchmark real time measurements may be noisy and will incur extra overhead.` If possible, disable CPU scaling to improve the consistency of results, see [here](https://google.github.io/benchmark/reducing_variance.html). You also want to have as little other load on your system as possible while the benchmark is running. If it is not possible to disable frequency scaling you need to increase the runtime of the benchmark with the commands below, but constant CPU frequency is necessary to get the most reliable results and measure small differences. 
+
+**REMINDER: Don't forget to reenable CPU scaling after you ran the benchmarks to save energy. Reboot may restore the settings as well.**
 
 The benchmark executable has a number of command line arguments that customize the execution, use `--help` to see all. There are two important arguments that can be used to get more consistent/stable results:
 - `--benchmark_min_time=<T>`: Iterate every benchmark so that the total runtime of iterations is at least `T` seconds. By default, the minimum time is 1 sec, which may not be enough on systems that aren't completely dedicated to the benchmark (60 secs worked well in our initial tests, but you may need to experiment if timings vary a lot)
