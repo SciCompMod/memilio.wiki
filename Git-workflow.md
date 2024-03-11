@@ -38,7 +38,7 @@ The software development process is inspired by [Scrum](https://en.wikipedia.org
 ## Working on an issue
 
 - When you start working on an issue, make sure it is attributed to the current sprint.
-- Then, you assign it to you and move it into the column "In Progress" or change the label to "status::in progess". If code changes are involved, create a branch. If you are working with a partner, mention the partner in the issue description. The assignee is responsible for the ticket.
+- Then, you assign it to you and move it into the column "In Progress" or change the label to "status::in progress". If code changes are involved, create a branch. If you are working with a partner, mention the partner in the issue description. The assignee is responsible for the ticket.
 - You should only work on one ticket at a time. It shouldn't happen that two tickets are "In Progress" at the same time.
 - If you completed the issue, set pull request to "Ready for Review". Check that all coding requirements of the author (automatically added as check boxes) are met. Assign the pull request to the person who should review your work and move the issue into the column "in review" or change the status to "status::in review". 
 
@@ -47,7 +47,7 @@ The software development process is inspired by [Scrum](https://en.wikipedia.org
 -  If the review has finished and the review has complains the issue is moved too "status::in progress" again, the issue is reassigned to the original assignee and the threads have to be resolved. Add the "WIP" tag before the the merge request again.
 - If the reviewer approves the work, the new code can be merged and the issue is automatically "Closed".
 - The reviewer is allowed to make small changes in the comments or documentation, e.g., remove typos. Also small changes as, e.g., adding/deleting spaces or empty lines can be done by the reviewer directly to speed up the process.
-- For all other changes which concern the code and its fuctionality, the reviewer has to write a comment or make a suggestion which than goes back to the developer (see above).
+- For all other changes which concern the code and its functionality, the reviewer has to write a comment or make a suggestion which than goes back to the developer (see above).
 
 ## Authors and contributions
 - To honor original authors as well as reviewers and reviewing suggestions, reviewers should be added as coauthors when merging a pull request. To do so, add the following line(s) at the end of the commit message:
