@@ -49,6 +49,15 @@ The software development process is inspired by [Scrum](https://en.wikipedia.org
 - The reviewer is allowed to make small changes in the comments or documentation, e.g., remove typos. Also small changes as, e.g., adding/deleting spaces or empty lines can be done by the reviewer directly to speed up the process.
 - For all other changes which concern the code and its fuctionality, the reviewer has to write a comment or make a suggestion which than goes back to the developer (see above).
 
+## Authors and contributions
+- To honor original authors as well as reviewers and reviewing suggestions, reviewers should be added as coauthors when merging a pull request. To do so, add the following line(s) at the end of the commit message:
+
+```
+COMMIT_MSG
+--- empty line ---
+Co-authored-by: NAME <ADDRESS@XYZ.COM>
+```
+
 ## Label list
 
 The full list of labels that should be used to identify issues can be found [here](https://github.com/DLR-SC/memilio/labels)
