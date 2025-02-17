@@ -17,6 +17,7 @@ Return Values:
   - The semantics of return value arguments have to make clear, how the ownership is handled
     - If the function creates an object (allocates), pass it as ``std::unique_ptr<T>&``
     - If the function simply changes an object, pass is as ``T&``
+  - Avoid producing unnecessarily long outputs. Ensure that all output is concise and limited to relevant information.
 
 Exceptions:
   - In order to avoid MPI deadlocks, do not use exceptions. Use logging or return codes.
