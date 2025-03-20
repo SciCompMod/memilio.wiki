@@ -13,6 +13,8 @@ For more information about `pre-commit` check [here](https://docs.pymc.io/en/lat
 
 Please be aware that the `isort` pre-commit hook accidentally sorts our own code with third party libraries, also see: https://github.com/PyCQA/isort/issues/2068 Be therefore sure to not commit python code from a worktree.
 
+
+
 # Language-specific
 
 * [C++ Coding Guidelines](cpp-coding-guidelines)
